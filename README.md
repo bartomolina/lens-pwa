@@ -1,10 +1,12 @@
+
+
 ## Lens PWA Starter App
 
 ### Environment variables
 
 ```
 NEXT_PUBLIC_PRIVY_APP_ID=
-# OneSignal (Optional): Required for uploading images
+# Pinata (Optional): Required for uploading images
 PINATA_JWT=
 # OneSignal (Optional): Required for notifications
 NEXT_PUBLIC_ONESIGNAL_APPID=
